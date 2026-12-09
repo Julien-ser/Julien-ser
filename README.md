@@ -15,10 +15,10 @@ Julien Serbanescu is a computer engineering student at the University of Guelph 
 | [pydantic-ai](https://github.com/pydantic/pydantic-ai) | Streaming support for `CohereModel` | [Merged #6100](https://github.com/pydantic/pydantic-ai/pull/6100) |
 | [pydantic-ai](https://github.com/pydantic/pydantic-ai) | Cohere `tool_choice` was dropped in the v2 chat API | [Merged #5833](https://github.com/pydantic/pydantic-ai/pull/5833) |
 | [mcp-atlassian](https://github.com/sooperset/mcp-atlassian) | Confluence permission-check tools | [Merged #1320](https://github.com/sooperset/mcp-atlassian/pull/1320) |
+| [mcp-atlassian](https://github.com/sooperset/mcp-atlassian) | Jira tool schemas name wiki markup when translation is off, so LLMs stop writing Markdown into raw fields | [Merged #1647](https://github.com/sooperset/mcp-atlassian/pull/1647) |
 | [mcp-atlassian](https://github.com/sooperset/mcp-atlassian) | Jira non-image attachments returned correctly (co-author) | [Merged #1469](https://github.com/sooperset/mcp-atlassian/pull/1469) |
 | [mcp-atlassian](https://github.com/sooperset/mcp-atlassian) | Credential validation cache across requests (co-author) | [Merged #1481](https://github.com/sooperset/mcp-atlassian/pull/1481) |
 | [mcp-atlassian](https://github.com/sooperset/mcp-atlassian) | `jira_to_markdown` kept `[~user]` mentions intact | [Open #1570](https://github.com/sooperset/mcp-atlassian/pull/1570) |
-| [smolagents](https://github.com/huggingface/smolagents) | `KeyError` in `AmazonBedrockModel` with inference profiles | [Open #2363](https://github.com/huggingface/smolagents/pull/2363) |
 | [crewAI](https://github.com/crewAIInc/crewAI) | Show the updated answer before the feedback prompt | [Open #6386](https://github.com/crewAIInc/crewAI/pull/6386) |
 
 ## Papers
